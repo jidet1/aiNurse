@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "specialization": "Cardiology",
+    "experience": 15,
+    "rating": 4.8,
+    "location": "Downtown Medical Center",
+    "consultation_fee": 200,
+    "availability": ["Monday", "Wednesday", "Friday"],
+    "keywords": ["heart", "chest pain", "palpitations", "blood pressure", "cardiac", "hypertension", "arrhythmia", "coronary", "angina"]
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "specialization": "Internal Medicine",
+    "experience": 12,
+    "rating": 4.6,
+    "location": "City General Hospital",
+    "consultation_fee": 150,
+    "availability": ["Monday", "Tuesday", "Thursday", "Friday"],
+    "keywords": ["fever", "fatigue", "general", "wellness", "chronic conditions", "routine", "checkup", "health maintenance", "screening"]
+  },
+  {
+    "id": 3,
+    "name": "Emily Rodriguez",
+    "specialization": "Pulmonology",
+    "experience": 18,
+    "rating": 4.9,
+    "location": "Respiratory Health Clinic",
+    "consultation_fee": 225,
+    "availability": ["Tuesday", "Wednesday", "Thursday"],
+    "keywords": ["cough", "breathing", "shortness of breath", "lung", "respiratory", "asthma", "pneumonia", "wheezing", "chest congestion", "oxygen"]
+  },
+  {
+    "id": 4,
+    "name": "David Wilson",
+    "specialization": "Neurology",
+    "experience": 20,
+    "rating": 4.7,
+    "location": "Neurological Institute",
+    "consultation_fee": 250,
+    "availability": ["Monday", "Wednesday", "Friday"],
+    "keywords": ["headache", "dizziness", "numbness", "weakness", "neurological", "migraine", "seizure", "confusion", "memory", "coordination"]
+  },
+  {
+    "id": 5,
+    "name": "Lisa Thompson",
+    "specialization": "Gastroenterology",
+    "experience": 14,
+    "rating": 4.5,
+    "location": "Digestive Health Center",
+    "consultation_fee": 190,
+    "availability": ["Tuesday", "Thursday", "Friday"],
+    "keywords": ["nausea", "vomiting", "abdominal pain", "digestive", "stomach", "diarrhea", "constipation", "heartburn", "bloating", "gastric"]
+  },
+  {
+    "id": 6,
+    "name": "Robert Kim",
+    "specialization": "Emergency Medicine",
+    "experience": 10,
+    "rating": 4.4,
+    "location": "Emergency Department",
+    "consultation_fee": 300,
+    "availability": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "keywords": ["emergency", "urgent", "severe pain", "trauma", "critical", "accident", "injury", "bleeding", "unconscious", "severe"]
+  },
+  {
+    "id": 7,
+    "name": "Maria Garcia",
+    "specialization": "Family Medicine",
+    "experience": 16,
+    "rating": 4.6,
+    "location": "Community Health Center",
+    "consultation_fee": 120,
+    "availability": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "keywords": ["family", "general health", "preventive care", "routine checkup", "primary care", "wellness", "health maintenance", "screening"]
+  },
+  {
+    "id": 8,
+    "name": "James Anderson",
+    "specialization": "Orthopedics",
+    "experience": 22,
+    "rating": 4.8,
+    "location": "Orthopedic Specialists",
+    "consultation_fee": 210,
+    "availability": ["Monday", "Wednesday", "Thursday"],
+    "keywords": ["joint pain", "bone", "muscle pain", "injury", "orthopedic", "fracture", "sprain", "arthritis", "back pain", "neck pain"]
+  },
+  {
+    "id": 9,
+    "name": "Jennifer Lee",
+    "specialization": "Dermatology",
+    "experience": 11,
+    "rating": 4.7,
+    "location": "Skin Care Clinic",
+    "consultation_fee": 180,
+    "availability": ["Tuesday", "Wednesday", "Friday"],
+    "keywords": ["rash", "skin", "dermatology", "acne", "skin condition", "eczema", "psoriasis", "mole", "itching", "dermatitis"]
+  },
+  {
+    "id": 10,
+    "name": "Thomas Brown",
+    "specialization": "Endocrinology",
+    "experience": 17,
+    "rating": 4.5,
+    "location": "Diabetes & Hormone Center",
+    "consultation_fee": 195,
+    "availability": ["Monday", "Tuesday", "Thursday"],
+    "keywords": ["diabetes", "thyroid", "hormone", "endocrine", "metabolism", "weight", "fatigue", "blood sugar", "insulin", "gland"]
+  },
+  {
+    "id": 11,
+    "name": "Amanda Foster",
+    "specialization": "Psychiatry",
+    "experience": 13,
+    "rating": 4.6,
+    "location": "Mental Health Center",
+    "consultation_fee": 175,
+    "availability": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+    "keywords": ["depression", "anxiety", "mental health", "stress", "mood", "psychiatric", "therapy", "counseling", "behavioral"]
+  },
+  {
+    "id": 12,
+    "name": "Kevin Park",
+    "specialization": "Ophthalmology",
+    "experience": 16,
+    "rating": 4.7,
+    "location": "Eye Care Institute",
+    "consultation_fee": 165,
+    "availability": ["Monday", "Tuesday", "Wednesday", "Friday"],
+    "keywords": ["eye", "vision", "sight", "ophthalmology", "eye pain", "blurred vision", "eye infection", "glaucoma", "cataracts"]
+  },
+  {
+    "id": 13,
+    "name": "Rachel Turner",
+    "specialization": "Gynecology",
+    "experience": 14,
+    "rating": 4.5,
+    "location": "Women's Health Clinic",
+    "consultation_fee": 185,
+    "availability": ["Monday", "Wednesday", "Thursday", "Friday"],
+    "keywords": ["women", "gynecology", "reproductive", "menstrual", "pregnancy", "pelvic pain", "gynecological", "feminine health"]
+  },
+  {
+    "id": 14,
+    "name": "Steven Wright",
+    "specialization": "Urology",
+    "experience": 19,
+    "rating": 4.4,
+    "location": "Urology Associates",
+    "consultation_fee": 205,
+    "availability": ["Tuesday", "Wednesday", "Thursday"],
+    "keywords": ["urinary", "kidney", "bladder", "prostate", "urology", "urination", "kidney stones", "urological", "genital"]
+  },
+  {
+    "id": 15,
+    "name": "Nicole Davis",
+    "specialization": "Pediatrics",
+    "experience": 11,
+    "rating": 4.8,
+    "location": "Children's Medical Center",
+    "consultation_fee": 140,
+    "availability": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "keywords": ["children", "pediatric", "infant", "child", "pediatrics", "baby", "adolescent", "childhood", "development"]
+  }
+]
